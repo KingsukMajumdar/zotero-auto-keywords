@@ -13,3 +13,4 @@ OUTPUT/
 *.pdf
 storage/
 ssh_token_key.txt
+token.txt
