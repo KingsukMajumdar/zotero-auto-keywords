@@ -1,0 +1,15 @@
+# Build output (upload the .xpi in a GitHub Release)
+OUTPUT/
+*.xpi
+
+# Secrets
+.env
+*.token
+*.key
+
+# Private library data must never come here
+*.sqlite
+*.bib
+*.pdf
+storage/
+ssh_token_key.key

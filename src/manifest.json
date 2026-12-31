@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Auto Keywords",
+  "version": "1.0.3",
+  "description": "Reads Index Terms or Keywords from the PDF of a new paper and adds them as tags.",
+  "author": "Kingsuk Majumdar",
+  "homepage_url": "https://github.com/KingsukMajumdar",
+  "applications": {
+    "zotero": {
+      "id": "auto-keywords@kingsukee.com",
+      "update_url": "https://auto-keywords.invalid/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "11.0.*"
+    }
+  }
+}
