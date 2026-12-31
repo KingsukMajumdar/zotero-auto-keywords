@@ -12,4 +12,4 @@ OUTPUT/
 *.bib
 *.pdf
 storage/
-ssh_token_key.key
+ssh_token_key.txt
